@@ -6,3 +6,5 @@ this application is used by citizens to report disaster by several means of evid
 CItizens can use images audio or text to bring more validity to their clames of a crisis
 
 Over all crisis management is necessary for minimising casualties and promoting high survival rate
+Manual form entry and voice-assisted speech capture with AI structuring.
+
