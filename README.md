@@ -1,4 +1,4 @@
-# Civics-Crisis-App
+Civics-Crisis-App
 OOP project
 
 this application is used by citizens to report disaster by several means of evidence and disaster discription
