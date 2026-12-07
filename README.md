@@ -8,3 +8,10 @@ CItizens can use images audio or text to bring more validity to their clames of 
 Over all crisis management is necessary for minimising casualties and promoting high survival rate
 Manual form entry and voice-assisted speech capture with AI structuring.
 
+Role-based authorization
+
+protects private user and
+report information.
+
+Approximate public map locations and controlled audio retention periods.
+Krio transcription accuracy and cloud service verifications require
