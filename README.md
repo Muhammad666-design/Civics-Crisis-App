@@ -15,3 +15,9 @@ report information.
 
 Approximate public map locations and controlled audio retention periods.
 Krio transcription accuracy and cloud service verifications require
+
+Backend
+
+On the back end their are 18 tables, 2 triggers, and possible stored procedures
+needed for maintaining the recording of crisis.
+This software was made with the help of 4 other collaborators and their efforts brought Crisis managemnt to life
